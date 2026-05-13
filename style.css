@@ -1,0 +1,18 @@
+h1{
+    color: #110ee6;
+    font-family: Arial, sans-serif;
+}
+p{
+    color: #d70808;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+body{
+    background-color: #23d713;
+    padding: 20px;
+}
+
+#elemento{
+    font-size: 20px;
+    font-weight: bold;
+}
